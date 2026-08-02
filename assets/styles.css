@@ -34,7 +34,7 @@ a { color: inherit; text-decoration: none; }
   gap: 20px;
   padding: 24px 0;
 }
-.brand { display: inline-flex; align-items: center; gap: 12px; font-weight: 750; letter-spacing: -0.02em; }
+.brand { display: inline-flex; align-items: center; gap: 12px; font-weight: 750; letter-spacing: 0; }
 .brand-mark {
   display: grid;
   place-items: center;
@@ -58,7 +58,7 @@ a { color: inherit; text-decoration: none; }
   margin: 0 0 14px;
   color: var(--accent);
   text-transform: uppercase;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.1em;
   font-size: 12px;
   font-weight: 800;
 }
@@ -67,11 +67,11 @@ h1 {
   margin-bottom: 22px;
   max-width: 780px;
   font-size: clamp(44px, 8vw, 88px);
-  line-height: 0.92;
-  letter-spacing: -0.075em;
+  line-height: 0.96;
+  letter-spacing: -0.035em;
 }
-h2 { font-size: clamp(30px, 5vw, 54px); line-height: 1; letter-spacing: -0.055em; }
-h3 { font-size: 24px; letter-spacing: -0.035em; }
+h2 { font-size: clamp(30px, 5vw, 54px); line-height: 1.03; letter-spacing: -0.025em; }
+h3 { font-size: 24px; letter-spacing: -0.012em; }
 .hero-text { max-width: 650px; color: var(--muted); font-size: 20px; line-height: 1.55; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
 .button {
@@ -109,7 +109,7 @@ h3 { font-size: 24px; letter-spacing: -0.035em; }
   background: radial-gradient(circle, rgba(244, 197, 106, 0.9), rgba(128, 242, 198, 0.1) 55%, transparent 70%);
   filter: blur(4px);
 }
-.card-label { color: var(--gold); font-size: 13px; text-transform: uppercase; letter-spacing: 0.16em; font-weight: 800; }
+.card-label { color: var(--gold); font-size: 13px; text-transform: uppercase; letter-spacing: 0.11em; font-weight: 800; }
 .hero-card h2 { position: relative; max-width: 390px; font-size: 42px; }
 ul { position: relative; margin: 34px 0 0; padding: 0; list-style: none; color: var(--muted); }
 li { padding: 12px 0; border-top: 1px solid var(--line); }
