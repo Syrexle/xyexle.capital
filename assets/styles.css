@@ -447,6 +447,95 @@ footer {
 footer img { height: 16px; width: auto; opacity: 0.85; }
 footer span:last-child { margin-left: auto; }
 
+
+/* ---------- Org chart (hero) ---------- */
+.org { display: flex; flex-direction: column; align-items: stretch; gap: 22px; padding: 24px 18px 20px; }
+.org-node {
+  position: relative;
+  display: block;
+  padding: 14px 16px;
+  border: 1px solid var(--line-strong);
+  border-radius: 14px;
+  background: var(--bg-2);
+}
+.org-node strong { display: block; font-weight: 500; font-size: 17px; letter-spacing: -0.01em; }
+.org-role { display: block; margin-bottom: 4px; font-family: var(--mono); font-size: 11px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--faint); }
+.org-node.root { text-align: center; }
+.org-node.labs { text-align: center; border-color: rgba(96, 165, 250, 0.5); background: rgba(37, 99, 235, 0.16); box-shadow: 0 0 40px rgba(37, 99, 235, 0.25); }
+.org-node.labs .org-role { color: var(--glow); }
+.org-node.root::after, .org-node.labs::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -23px;
+  width: 1px;
+  height: 22px;
+  background: linear-gradient(var(--line-strong), var(--glow));
+}
+.org-branches { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.org-branches::before {
+  content: "";
+  position: absolute;
+  left: 16.6%;
+  right: 16.6%;
+  top: -11px;
+  height: 1px;
+  background: var(--line-strong);
+}
+.org-node.leaf { padding: 12px 12px; text-align: center; transition: border-color 0.2s, background 0.2s; }
+.org-node.leaf::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: -12px;
+  width: 1px;
+  height: 11px;
+  background: var(--line-strong);
+}
+.org-node.leaf:hover { border-color: var(--glow); background: rgba(37, 99, 235, 0.12); }
+.org-node.leaf strong { font-size: 15px; }
+.org-node.leaf p { margin: 2px 0 0; font-size: 12px; line-height: 1.4; }
+
+/* ---------- Labs practices ---------- */
+.practice-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.practice {
+  position: relative;
+  overflow: hidden;
+  padding: 34px 32px 30px;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: linear-gradient(180deg, var(--surface-strong), var(--surface));
+  transition: border-color 0.3s, transform 0.3s;
+}
+.practice::before {
+  content: "";
+  position: absolute;
+  inset: -40% -20% auto auto;
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(37, 99, 235, 0.28), transparent 65%);
+  pointer-events: none;
+}
+.practice.signal::before { background: radial-gradient(circle, rgba(96, 165, 250, 0.26), transparent 65%); }
+.practice:hover { transform: translateY(-4px); border-color: var(--line-strong); }
+.practice > * { position: relative; }
+.practice code { font-family: var(--mono); font-size: 13px; color: var(--glow); }
+.practice h3 { margin: 18px 0 10px; font-size: 34px; letter-spacing: -0.035em; }
+.practice-head p { max-width: 460px; font-size: 16px; }
+.practice ul { list-style: none; margin: 26px 0 0; padding: 0; border-top: 1px solid var(--line); }
+.practice li {
+  display: flex;
+  gap: 12px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 15px;
+  color: var(--text);
+}
+.practice li::before { content: "→"; color: var(--glow); font-family: var(--mono); }
+.practice li:last-child { border-bottom: 0; padding-bottom: 0; }
+#clients .portfolio-media { background: #0b0d0c; }
+
 /* ---------- Reveal on scroll ---------- */
 .js .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1); }
 .js .reveal.in { opacity: 1; transform: none; }
@@ -471,6 +560,7 @@ footer span:last-child { margin-left: auto; }
   .use-grid { grid-template-columns: repeat(2, 1fr); }
   .split { grid-template-columns: 1fr; gap: 24px; }
   .sticky { position: static; }
+  .practice-grid { grid-template-columns: 1fr; }
   .portfolio-card { grid-template-columns: 1fr; }
   .portfolio-media { border-right: 0; border-bottom: 1px solid var(--line); }
   .portfolio-media img { min-height: 0; aspect-ratio: 3 / 1; }
@@ -493,6 +583,11 @@ footer span:last-child { margin-left: auto; }
   .service-list article { grid-template-columns: 1fr; gap: 8px; }
   .portfolio-media img { aspect-ratio: 2 / 1; }
   .portfolio-body { padding: 26px 22px 24px; }
+  .practice { padding: 28px 22px 24px; }
+  .practice h3 { font-size: 28px; }
+  .org-branches { gap: 6px; }
+  .org-node.leaf { padding: 10px 6px; }
+  .org-node.leaf p { font-size: 11px; }
   .cta { margin-top: 96px; }
   .cta-inner { padding: 64px 22px; border-radius: 24px; }
   footer { flex-direction: column; align-items: flex-start; gap: 12px; }
