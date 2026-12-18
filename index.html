@@ -3,122 +3,233 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>xyexle.capital — Technology Consulting & Software Development</title>
+    <title>Xyexle Capital — Technology Consulting & Software Development</title>
     <meta
       name="description"
-      content="xyexle.capital provides software development, applied AI, automation, and technology consulting services for growing teams."
+      content="Xyexle Capital provides software development, applied AI, automation, and technology consulting services for growing teams."
     />
-    <meta property="og:title" content="xyexle.capital" />
-    <meta property="og:description" content="Software development, applied AI, automation, and technology consulting." />
+    <meta property="og:title" content="Xyexle Capital" />
+    <meta property="og:description" content="Building, owning, and scaling what's next. Software development, applied AI, automation, and technology consulting." />
     <meta property="og:type" content="website" />
-    <meta name="theme-color" content="#080a12" />
+    <meta property="og:image" content="https://syrexle.github.io/xyexle.capital/assets/banner.jpg" />
+    <meta name="theme-color" content="#050816" />
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="assets/styles.css?v=spacing-20260802" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/styles.css?v=brand-20261217" />
   </head>
   <body>
-    <div class="site-shell">
-      <header class="nav">
-        <a class="brand" href="#top" aria-label="xyexle.capital home">
-          <span class="brand-mark">X</span>
-          <span>xyexle.capital</span>
+    <div class="backdrop" aria-hidden="true">
+      <div class="backdrop-grid"></div>
+      <div class="backdrop-glow"></div>
+    </div>
+
+    <header class="nav">
+      <div class="nav-inner shell">
+        <a class="brand" href="#top" aria-label="Xyexle Capital home">
+          <img src="assets/logo-white.png" alt="Xyexle Capital" width="1109" height="188" />
         </a>
         <nav aria-label="Primary navigation">
+          <a href="#use-cases">Use cases</a>
           <a href="#services">Services</a>
-          <a href="#focus">Focus</a>
           <a href="#approach">Approach</a>
-          <a href="mailto:xyexle.capital@gmail.com">Contact</a>
+          <a href="#contact">Contact</a>
         </nav>
-      </header>
+        <a class="button small primary" href="mailto:xyexle.capital@gmail.com?subject=Project%20inquiry%20for%20xyexle.capital">Start a project</a>
+      </div>
+    </header>
 
-      <main id="top">
-        <section class="hero">
-          <div class="hero-copy">
-            <p class="eyebrow">Technology consulting · software development · applied AI</p>
-            <h1>Software products, automation, and AI workflows for modern teams.</h1>
-            <p class="hero-text">
-              xyexle.capital helps companies design, build, and improve practical technology systems — from lightweight web products to AI-assisted operations and advisory support.
-            </p>
-            <div class="hero-actions">
-              <a class="button primary" href="mailto:xyexle.capital@gmail.com">Start a conversation</a>
-              <a class="button secondary" href="#services">View services</a>
-            </div>
-          </div>
-          <aside class="hero-card" aria-label="Company snapshot">
-            <div class="orb"></div>
-            <p class="card-label">Operating model</p>
-            <h2>Practical. Technical. Built around business outcomes.</h2>
-            <ul>
-              <li>Custom websites and software prototypes</li>
-              <li>Applied AI tools, automations, and internal workflows</li>
-              <li>Product strategy and technology advisory services</li>
-            </ul>
-          </aside>
-        </section>
-
-        <section id="services" class="section split">
-          <div>
-            <p class="eyebrow">Services</p>
-            <h2>A focused technology partner for digital products and operations.</h2>
-          </div>
-          <p>
-            We support teams that need clear technical direction, fast execution, and reliable delivery. Work can include landing pages, dashboards, MVPs, automation systems, AI workflow design, and consulting for software-enabled business operations.
+    <main id="top">
+      <section class="hero shell">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="pulse" aria-hidden="true"></span>Technology consulting · software · applied AI</p>
+          <h1>Practical software, automation, and AI systems for <em>growing teams.</em></h1>
+          <p class="hero-text">
+            Xyexle Capital helps operators turn messy workflows into reliable web products, dashboards, internal tools, and AI-assisted processes.
           </p>
-        </section>
+          <div class="hero-actions">
+            <a class="button primary" href="mailto:xyexle.capital@gmail.com?subject=Project%20inquiry%20for%20xyexle.capital">Start a project <span aria-hidden="true">→</span></a>
+            <a class="button ghost" href="#use-cases">Explore use cases</a>
+          </div>
+          <div class="tech-strip" aria-label="Common build stack">
+            <span class="tech-label">Built with</span>
+            <span>React</span>
+            <span>Next.js</span>
+            <span>Python</span>
+            <span>Supabase</span>
+            <span>OpenAI</span>
+            <span>Vercel</span>
+          </div>
+        </div>
 
-        <section id="focus" class="grid section" aria-label="Focus areas">
-          <article class="tile">
-            <span>01</span>
-            <h3>Software Development</h3>
-            <p>Websites, internal tools, prototypes, dashboards, and lightweight product builds.</p>
-          </article>
-          <article class="tile">
-            <span>02</span>
-            <h3>Applied AI</h3>
-            <p>AI-assisted workflows, agent tooling, automation design, and practical model integration.</p>
-          </article>
-          <article class="tile">
-            <span>03</span>
-            <h3>Technology Consulting</h3>
-            <p>Product planning, vendor evaluation, system design, and implementation guidance.</p>
-          </article>
-          <article class="tile">
-            <span>04</span>
-            <h3>Operations Automation</h3>
-            <p>Repeatable workflows, data capture, reporting systems, and process improvements.</p>
-          </article>
-        </section>
+        <aside class="system-card" aria-label="Workflow system preview">
+          <div class="card-header">
+            <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span>workflow.system</span>
+            <code><span class="status-dot" aria-hidden="true"></span>live</code>
+          </div>
+          <ol class="pipeline">
+            <li>
+              <span class="step-no">01</span>
+              <div>
+                <strong>Manual input</strong>
+                <p>Forms, spreadsheets, inboxes, requests.</p>
+              </div>
+            </li>
+            <li class="active">
+              <span class="step-no">02</span>
+              <div>
+                <strong>AI + automation</strong>
+                <p>Routing, extraction, summaries, alerts.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-no">03</span>
+              <div>
+                <strong>Useful system</strong>
+                <p>Dashboards, internal tools, repeatable ops.</p>
+              </div>
+            </li>
+          </ol>
+          <div class="terminal">
+            <code><span class="prompt">$</span> scope --fast-proof</code>
+            <p>Design the workflow. Build the first useful slice. Improve from real usage.</p>
+          </div>
+        </aside>
+      </section>
 
-        <section id="approach" class="section approach">
+      <section class="banner shell reveal">
+        <img src="assets/banner.jpg" alt="Building, Owning, and Scaling What's Next" width="2172" height="724" loading="lazy" />
+      </section>
+
+      <section id="use-cases" class="section shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Use cases</p>
+          <h2>Useful when teams need software to replace manual operations.</h2>
+        </div>
+        <div class="use-grid">
+          <article class="reveal">
+            <span class="icon" aria-hidden="true">⌘</span>
+            <h3>Internal tools</h3>
+            <p>Custom apps for intake, review, status tracking, approvals, and team workflows.</p>
+          </article>
+          <article class="reveal">
+            <span class="icon" aria-hidden="true">↯</span>
+            <h3>AI workflows</h3>
+            <p>Applied AI for summarization, classification, extraction, routing, and operator support.</p>
+          </article>
+          <article class="reveal">
+            <span class="icon" aria-hidden="true">◫</span>
+            <h3>Dashboards</h3>
+            <p>Reporting surfaces that turn fragmented data into simple business visibility.</p>
+          </article>
+          <article class="reveal">
+            <span class="icon" aria-hidden="true">↻</span>
+            <h3>Automation systems</h3>
+            <p>Repeatable processes across forms, email, APIs, databases, and notifications.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="services" class="section shell split">
+        <div class="section-heading sticky reveal">
+          <p class="eyebrow">Services</p>
+          <h2>Focused technical delivery without enterprise overhead.</h2>
+          <p class="lede">One accountable team, from first scope to shipped system.</p>
+        </div>
+        <div class="service-list">
+          <article class="reveal">
+            <code>software.dev</code>
+            <div>
+              <h3>Software Development</h3>
+              <p>Websites, MVPs, prototypes, dashboards, and internal products built around specific business workflows.</p>
+            </div>
+          </article>
+          <article class="reveal">
+            <code>applied.ai</code>
+            <div>
+              <h3>Applied AI</h3>
+              <p>AI-assisted workflows, agent tooling, model integrations, and practical automation design.</p>
+            </div>
+          </article>
+          <article class="reveal">
+            <code>tech.advisory</code>
+            <div>
+              <h3>Technology Consulting</h3>
+              <p>Product planning, vendor evaluation, system design, and implementation guidance.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Example engagements</p>
+          <h2>Small scopes that create visible operational leverage.</h2>
+        </div>
+        <div class="proof-grid">
+          <article class="reveal">
+            <p class="mono-label">01 / prototype</p>
+            <h3>Launch a focused MVP</h3>
+            <p>Turn a product idea or service workflow into a working web app, demo, or internal prototype.</p>
+          </article>
+          <article class="reveal">
+            <p class="mono-label">02 / automation</p>
+            <h3>Connect the recurring work</h3>
+            <p>Replace manual handoffs with forms, APIs, notifications, database updates, and reporting loops.</p>
+          </article>
+          <article class="reveal">
+            <p class="mono-label">03 / AI ops</p>
+            <h3>Add AI where it helps</h3>
+            <p>Use models for extraction, classification, summaries, and operator copilots, not vague AI theater.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="approach" class="section shell">
+        <div class="section-heading reveal">
           <p class="eyebrow">Approach</p>
           <h2>Simple scope, fast proof, useful systems.</h2>
-          <div class="steps">
-            <div>
-              <strong>Assess</strong>
-              <p>Understand the workflow, users, constraints, and current technology stack.</p>
-            </div>
-            <div>
-              <strong>Build</strong>
-              <p>Create a focused website, prototype, automation, or advisory deliverable.</p>
-            </div>
-            <div>
-              <strong>Improve</strong>
-              <p>Refine based on feedback, usage, and measurable business outcomes.</p>
-            </div>
-          </div>
-        </section>
+        </div>
+        <ol class="steps">
+          <li class="reveal">
+            <span class="step-no">01</span>
+            <strong>Assess</strong>
+            <p>Map the workflow, users, constraints, systems, and success criteria.</p>
+          </li>
+          <li class="reveal">
+            <span class="step-no">02</span>
+            <strong>Build</strong>
+            <p>Create the prototype, internal tool, automation, AI workflow, or advisory deliverable.</p>
+          </li>
+          <li class="reveal">
+            <span class="step-no">03</span>
+            <strong>Improve</strong>
+            <p>Refine with usage feedback, handoff documentation, and measurable next steps.</p>
+          </li>
+        </ol>
+      </section>
 
-        <section class="cta">
+      <section class="cta shell reveal" id="contact">
+        <div class="cta-inner">
           <p class="eyebrow">Contact</p>
-          <h2>For software development, AI, automation, or technology consulting inquiries.</h2>
-          <a class="button primary" href="mailto:xyexle.capital@gmail.com">xyexle.capital@gmail.com</a>
-        </section>
-      </main>
+          <h2>Have a workflow, product idea, or AI automation need?</h2>
+          <p>Send the context. We’ll reply with next steps, potential scope, and whether there’s a fit.</p>
+          <div class="cta-actions">
+            <a class="button primary" href="mailto:xyexle.capital@gmail.com?subject=Project%20inquiry%20for%20xyexle.capital">Email us about a project <span aria-hidden="true">→</span></a>
+            <a class="mail" href="mailto:xyexle.capital@gmail.com">xyexle.capital@gmail.com</a>
+          </div>
+        </div>
+      </section>
+    </main>
 
-      <footer>
-        <span>© <span id="year"></span> xyexle.capital</span>
-        <span>Software development, applied AI, automation, and technology consulting services.</span>
-      </footer>
-    </div>
+    <footer class="shell">
+      <img src="assets/logo-white.png" alt="Xyexle Capital" width="1109" height="188" loading="lazy" />
+      <span>Building, owning, and scaling what’s next.</span>
+      <span>© <span id="year"></span> Xyexle Capital</span>
+    </footer>
+
     <script src="assets/site.js"></script>
   </body>
 </html>
