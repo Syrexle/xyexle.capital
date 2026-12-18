@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Xyexle Labs">
+  <defs>
+    <linearGradient id="lw" x1="8" y1="34" x2="58" y2="8" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#bfdbfe"/>
+      <stop offset="1" stop-color="#60a5fa"/>
+    </linearGradient>
+    <linearGradient id="rw" x1="28" y1="40" x2="58" y2="8" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1d4ed8"/>
+      <stop offset="1" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+  <path d="M58 7 L5 30 L27 38 Z" fill="url(#lw)"/>
+  <path d="M58 7 L27 38 L36 58 Z" fill="url(#rw)"/>
+  <path d="M27 38 L36 58 L29 47 Z" fill="#1e3a8a"/>
+  <path d="M27 38 L29 47 L24 52 Z" fill="#172554"/>
+</svg>
