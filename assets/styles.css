@@ -318,7 +318,9 @@ a.product-row:hover { background: rgba(37, 99, 235, 0.1); }
 .product-row .name strong { font-size: 17px; font-weight: 500; letter-spacing: -0.015em; }
 .product-row .name em { font-style: normal; font-size: 14px; color: var(--muted); }
 .product-row .cat { font-family: var(--mono); font-size: 12px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--glow); }
-.product-row .visit { justify-self: end; }
+.product-row .visit { justify-self: end; white-space: nowrap; }
+.org-table .product-row:first-child { border-top: 0; }
+@media (max-width: 900px) { .org-table .product-row .tags:empty { display: none; } }
 a.product-row:hover .visit span { transform: translate(2px, -2px); }
 @media (max-width: 900px) {
   .product-row.head { display: none; }
