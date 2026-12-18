@@ -281,6 +281,31 @@ article.portfolio-card:hover .portfolio-media img { transform: none; }
 .holding .visit { grid-column: 1 / -1; padding-top: 18px; border-top: 1px solid var(--line); }
 .holding:hover .visit span { transform: translate(2px, -2px); }
 
+
+/* Products: compact tiles under the Labs card */
+.products-label {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 40px 0 16px;
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--faint);
+}
+.products-label::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+.product-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+@media (max-width: 1000px) { .product-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) { .product-grid { grid-template-columns: 1fr; } }
+.portfolio-card.product { display: flex; flex-direction: column; border-radius: 20px; }
+.product .portfolio-media { border-right: 0; border-bottom: 1px solid var(--line); }
+.product .portfolio-media img { height: auto; min-height: 0; aspect-ratio: 3 / 1; }
+.product .portfolio-body { flex: 1; padding: 22px 22px 20px; }
+.product .portfolio-body h3 { font-size: 21px; }
+.product .portfolio-tagline { margin-bottom: 10px; font-size: 15px; }
+.product .portfolio-body p:not(.mono-label):not(.portfolio-tagline) { margin-bottom: 22px; font-size: 14px; }
+
 /* ---------- CTA ---------- */
 .cta { margin-top: 128px; }
 .cta-inner {
