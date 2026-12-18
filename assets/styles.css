@@ -250,7 +250,13 @@ h3 { margin-bottom: 10px; font-size: 19px; font-weight: 500; letter-spacing: -0.
 .portfolio-card:hover .visit span { transform: translate(2px, -2px); }
 article.portfolio-card:hover { transform: none; box-shadow: none; border-color: var(--line); }
 article.portfolio-card:hover .portfolio-media img { transform: none; }
-.soon { font-family: var(--mono); font-size: 12px; color: var(--faint); }
+.clients { flex-basis: 100%; display: flex; flex-direction: column; gap: 12px; padding-top: 18px; border-top: 1px solid var(--line); }
+.clients-label { font-family: var(--mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--faint); }
+.client-logos { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px; margin: 0; padding: 0; list-style: none; }
+.client-logos img { height: 18px; width: auto; opacity: 0.72; transition: opacity 0.2s; }
+.client-logos img.cap { height: 12px; }
+.client-logos img.tv { height: 16px; }
+.client-logos img:hover { opacity: 1; }
 
 
 /* ---------- Portfolio holdings ---------- */
