@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Ledger Line">
+  <rect x="4" y="4" width="11" height="11" fill="#e4002b"/>
+  <rect x="17" y="4" width="11" height="11" fill="#ffcd00"/>
+  <rect x="4" y="17" width="11" height="11" fill="#00a94f"/>
+  <rect x="17" y="17" width="11" height="11" fill="#3d7fe6"/>
+</svg>
