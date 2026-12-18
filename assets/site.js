@@ -2,7 +2,11 @@ document.getElementById('year').textContent = new Date().getFullYear();
 
 // Nav background once the page scrolls.
 const nav = document.querySelector('.nav');
-const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 8);
+const toTop = document.querySelector('.to-top');
+const onScroll = () => {
+  nav.classList.toggle('scrolled', window.scrollY > 8);
+  toTop.classList.toggle('show', window.scrollY > 400);
+};
 onScroll();
 window.addEventListener('scroll', onScroll, { passive: true });
 
@@ -24,3 +28,11 @@ if ('IntersectionObserver' in window) {
   );
   document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
 }
+
+// Back to top: smooth unless the visitor prefers reduced motion.
+toTop.addEventListener('click', (e) => {
+  e.preventDefault();
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+  history.replaceState(null, '', location.pathname + location.search);
+});
