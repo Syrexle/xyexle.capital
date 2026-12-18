@@ -250,12 +250,17 @@ h3 { margin-bottom: 10px; font-size: 19px; font-weight: 500; letter-spacing: -0.
 .portfolio-card:hover .visit span { transform: translate(2px, -2px); }
 article.portfolio-card:hover { transform: none; box-shadow: none; border-color: var(--line); }
 article.portfolio-card:hover .portfolio-media img { transform: none; }
-.clients { display: flex; align-items: center; gap: 12px; }
-.clients-label { font-family: var(--mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--faint); }
-.client-logos { display: flex; align-items: center; gap: 12px; margin: 0; padding: 0; list-style: none; }
-.client-logos li { display: grid; place-items: center; width: 24px; height: 24px; }
-.client-logos img { max-width: 24px; max-height: 24px; width: auto; height: auto; }
-.client-logos img.tile { width: 22px; height: 22px; border-radius: 6px; }
+.clients { display: flex; align-items: center; gap: 8px; }
+.clients-label { font-family: var(--mono); font-size: 11px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--faint); }
+.client-logos { display: flex; align-items: center; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.client-logos li { display: grid; place-items: center; width: 22px; height: 22px; }
+.client-logos img { max-width: 22px; max-height: 22px; width: auto; height: auto; }
+.client-logos img.tile { width: 20px; height: 20px; border-radius: 6px; }
+.client-logos li.wide { width: 29px; }
+.client-logos li.wide img { max-width: 29px; }
+.client-logos a { display: grid; place-items: center; width: 100%; height: 100%; border-radius: 6px; opacity: 0.9; transition: opacity 0.2s, transform 0.2s; }
+.client-logos a:hover, .client-logos a:focus-visible { opacity: 1; transform: translateY(-2px); }
+.client-logos a:focus-visible { outline: 2px solid var(--glow); outline-offset: 3px; }
 
 
 /* ---------- Portfolio holdings ---------- */
